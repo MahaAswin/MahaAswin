@@ -14,7 +14,7 @@
 * 💻 **Full Stack Developer** specializing in Spring Boot and MERN Stack
 * 🚀 Passionate about building scalable web applications and AI-powered solutions
 * 🏆 National-Level Hackathon Finalist
-* 🔥 **300+ LeetCode** & **900+ Skillrack** Problems Solved
+* 🔥 **450+ LeetCode** & **900+ Skillrack** Problems Solved
 * 🌱 Continuously learning Backend Systems, System Design, and Modern Web Technologies
 
 ---
