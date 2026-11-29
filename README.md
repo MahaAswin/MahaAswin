@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Maha Aswin S B banner" />
+<img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/banner.svg" width="100%" alt="Maha Aswin S B banner" />
 
 <br/>
 
@@ -26,8 +26,8 @@ I turn ideas into scalable backends, clean frontends and AI-powered products.
 <h2 align="center">Languages and activity</h2>
 
 <div align="center">
-<img src="assets/overview.svg" width="100%" alt="Skill radar and main languages" />
-<img src="assets/stats.svg" width="100%" alt="Coding stats" />
+<img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/overview.svg" width="100%" alt="Skill radar and main languages" />
+<img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/stats.svg" width="100%" alt="Coding stats" />
 </div>
 
 <h2 align="center">Projects</h2>
@@ -35,12 +35,12 @@ I turn ideas into scalable backends, clean frontends and AI-powered products.
 <div align="center">
 <table>
 <tr>
-<td><img src="assets/proj_queueless.svg" width="430" alt="QueueLess" /></td>
-<td><img src="assets/proj_taskpilot.svg" width="430" alt="TaskPilot AI" /></td>
+<td><img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/proj_queueless.svg" width="430" alt="QueueLess" /></td>
+<td><img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/proj_taskpilot.svg" width="430" alt="TaskPilot AI" /></td>
 </tr>
 <tr>
-<td><img src="assets/proj_packngo.svg" width="430" alt="PackNgo" /></td>
-<td><img src="assets/proj_quickbite.svg" width="430" alt="QuickBite" /></td>
+<td><img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/proj_packngo.svg" width="430" alt="PackNgo" /></td>
+<td><img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/proj_quickbite.svg" width="430" alt="QuickBite" /></td>
 </tr>
 </table>
 </div>
@@ -48,7 +48,7 @@ I turn ideas into scalable backends, clean frontends and AI-powered products.
 <h2 align="center">Achievements</h2>
 
 <div align="center">
-<img src="assets/achievements.svg" width="100%" alt="Achievements" />
+<img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/achievements.svg" width="100%" alt="Achievements" />
 </div>
 
 <h2 align="center">Tech stack</h2>
@@ -97,5 +97,5 @@ I turn ideas into scalable backends, clean frontends and AI-powered products.
 </p>
 
 <div align="center">
-<img src="assets/footer.svg" width="100%" alt="Code. Build. Learn. Improve. Repeat." />
+<img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/footer.svg" width="100%" alt="Code. Build. Learn. Improve. Repeat." />
 </div>
