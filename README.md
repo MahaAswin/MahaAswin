@@ -1,36 +1,36 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/banner.svg" width="100%" alt="Maha Aswin S B banner" />
+<img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/banner.svg" width="100%" alt="Maha Aswin S B, Full Stack Developer" />
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=MahaAswin&label=VIEWS&color=008b8b&style=flat-square)
-![Followers](https://img.shields.io/github/followers/MahaAswin?style=flat-square&color=008b8b&label=FOLLOWERS)
-![Open](https://img.shields.io/badge/OPEN%20TO-INTERNSHIPS-00c853?style=flat-square)
+![Views](https://komarev.com/ghpvc/?username=MahaAswin&label=VIEWS&color=c9a96a&labelColor=111827&style=flat-square)
+![Followers](https://img.shields.io/github/followers/MahaAswin?style=flat-square&color=c9a96a&labelColor=111827&label=FOLLOWERS)
 
 </div>
 
-<h2 align="center">About Me</h2>
+<div align="center"><img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/h_about.svg" width="100%" alt="About" /></div>
 
 <p align="center">
-I'm <b>Maha Aswin S B</b>, a B.Tech IT student at Sri Eshwar College of Engineering (2024–2028).<br/>
-I turn ideas into scalable backends, clean frontends and AI-powered products.
+I'm <b>Maha Aswin S B</b>, a B.Tech Information Technology student at Sri Eshwar College of Engineering (2024–2028).<br/>
+I design and build scalable backends, clean frontends and AI-powered products, with a strong foundation in data structures and algorithms.
 </p>
 
-- 🚀 **Just built:** QueueLess, a smart queue & pickup platform (completed, Nov 2026)
-- 🤖 **Recently shipped:** TaskPilot AI, a multi-agent productivity platform
-- 🎯 **Goal:** a backend / full stack role where I can ship real products at scale
-- 🏆 **Hackathons:** India Innovates 2026 finalist · Origin Top 10 · CodeSprint 2026 Top 15
-- 💬 **Ask me about:** Spring Boot, JWT + RBAC, multi-agent AI, LeetCode
+- **Recently completed:** QueueLess, a smart queue and pickup management platform
+- **Recently shipped:** TaskPilot AI, a multi-agent productivity platform
+- **Looking for:** backend and full stack roles where I can ship real products at scale
+- **Hackathons:** India Innovates 2026 finalist · Origin Top 10 · CodeSprint 2026 Top 15
+- **Ask me about:** Spring Boot, JWT and RBAC, multi-agent AI, problem solving
 
-<h2 align="center">Languages and activity</h2>
+<div align="center"><img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/h_focus.svg" width="100%" alt="Skills and focus" /></div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/overview.svg" width="100%" alt="Skill radar and main languages" />
-<img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/stats.svg" width="100%" alt="Coding stats" />
+<img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/overview.svg" width="100%" alt="Skill radar and core languages" />
+<br/>
+<a href="https://leetcode.com/MahaAswinSB"><img height="170" src="https://leetcard.jacoblin.cool/MahaAswinSB?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" /></a>
 </div>
 
-<h2 align="center">Projects</h2>
+<div align="center"><img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/h_projects.svg" width="100%" alt="Selected projects" /></div>
 
 <div align="center">
 <table>
@@ -45,55 +45,56 @@ I turn ideas into scalable backends, clean frontends and AI-powered products.
 </table>
 </div>
 
-<h2 align="center">Achievements</h2>
+<div align="center"><img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/h_achievements.svg" width="100%" alt="Achievements" /></div>
+
+<div align="center"><img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/achievements.svg" width="100%" alt="Achievements" /></div>
+
+<div align="center"><img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/h_stack.svg" width="100%" alt="Tech stack" /></div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/achievements.svg" width="100%" alt="Achievements" />
+
+![Java](https://img.shields.io/badge/Java-111827?style=for-the-badge&logo=openjdk&logoColor=c9a96a)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-111827?style=for-the-badge&logo=springboot&logoColor=c9a96a)
+![React](https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=c9a96a)
+![Node.js](https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=nodedotjs&logoColor=c9a96a)
+![Express](https://img.shields.io/badge/Express-111827?style=for-the-badge&logo=express&logoColor=c9a96a)
+![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=c9a96a)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=c9a96a)
+![MongoDB](https://img.shields.io/badge/MongoDB-111827?style=for-the-badge&logo=mongodb&logoColor=c9a96a)
+![MySQL](https://img.shields.io/badge/MySQL-111827?style=for-the-badge&logo=mysql&logoColor=c9a96a)
+![Docker](https://img.shields.io/badge/Docker-111827?style=for-the-badge&logo=docker&logoColor=c9a96a)
+![Git](https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=c9a96a)
+![Postman](https://img.shields.io/badge/Postman-111827?style=for-the-badge&logo=postman&logoColor=c9a96a)
+
 </div>
 
-<h2 align="center">Tech stack</h2>
+<div align="center"><img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/h_activity.svg" width="100%" alt="GitHub activity" /></div>
 
 <div align="center">
-
-![Java](https://img.shields.io/badge/Java-0d1319?style=for-the-badge&logo=openjdk&logoColor=00e5c0)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-0d1319?style=for-the-badge&logo=springboot&logoColor=00e5c0)
-![React](https://img.shields.io/badge/React-0d1319?style=for-the-badge&logo=react&logoColor=00e5c0)
-![Node.js](https://img.shields.io/badge/Node.js-0d1319?style=for-the-badge&logo=nodedotjs&logoColor=00e5c0)
-![Express](https://img.shields.io/badge/Express-0d1319?style=for-the-badge&logo=express&logoColor=00e5c0)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1319?style=for-the-badge&logo=javascript&logoColor=00e5c0)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1319?style=for-the-badge&logo=postgresql&logoColor=00e5c0)
-![MongoDB](https://img.shields.io/badge/MongoDB-0d1319?style=for-the-badge&logo=mongodb&logoColor=00e5c0)
-![MySQL](https://img.shields.io/badge/MySQL-0d1319?style=for-the-badge&logo=mysql&logoColor=00e5c0)
-![Docker](https://img.shields.io/badge/Docker-0d1319?style=for-the-badge&logo=docker&logoColor=00e5c0)
-![Git](https://img.shields.io/badge/Git-0d1319?style=for-the-badge&logo=git&logoColor=00e5c0)
-![Postman](https://img.shields.io/badge/Postman-0d1319?style=for-the-badge&logo=postman&logoColor=00e5c0)
-
-</div>
-
-<h2 align="center">GitHub activity</h2>
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MahaAswin&bg_color=0d1319&color=00e5c0&line=00e5c0&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MahaAswin&bg_color=0b101b&color=c9a96a&line=c9a96a&point=f5f1e8&area=true&area_color=c9a96a&hide_border=true" width="100%" alt="Activity graph" />
 <br/>
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MahaAswin&show_icons=true&hide_border=true&bg_color=0d1319&title_color=00e5c0&icon_color=00e5c0&text_color=c9d1d9" />
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=MahaAswin&background=0d1319&ring=00e5c0&fire=00e5c0&currStreakLabel=00e5c0&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=7d8590&border=00e5c0" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=MahaAswin&show_icons=true&hide_border=true&bg_color=0b101b&title_color=c9a96a&icon_color=c9a96a&text_color=c9d1d9" alt="GitHub stats" />
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=MahaAswin&background=0b101b&ring=c9a96a&fire=c9a96a&currStreakLabel=c9a96a&sideLabels=c9d1d9&currStreakNum=f5f1e8&sideNums=f5f1e8&dates=6b7586&border=c9a96a" alt="Contribution streak" />
 </div>
 
-<h2 align="center">Certifications</h2>
+<div align="center"><img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/h_certs.svg" width="100%" alt="Certifications" /></div>
 
 <p align="center">
-☁️ Cloud Infrastructure (Microsoft Learn) · 🧩 Design Thinking (NPTEL) · ☕ Java (Infosys)<br/>
-🤖 Generative AI (IBM SkillBuild) · 📚 DSA (Udemy)
+Cloud Infrastructure · <i>Microsoft Learn</i><br/>
+Design Thinking: A Primer · <i>NPTEL</i><br/>
+Java Programming · <i>Infosys</i><br/>
+Introduction to Generative AI · <i>IBM SkillBuild</i><br/>
+Mastering Data Structures &amp; Algorithms · <i>Udemy</i>
 </p>
 
-<h2 align="center">Contacts</h2>
+<div align="center"><img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/h_contact.svg" width="100%" alt="Contact" /></div>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/maha-aswin-s-b-288b43313/"><img src="https://img.shields.io/badge/LINKEDIN-008080?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:mahaaswinsb@gmail.com"><img src="https://img.shields.io/badge/GMAIL-008080?style=flat-square&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/MahaAswin"><img src="https://img.shields.io/badge/GITHUB-008080?style=flat-square&logo=github&logoColor=white"/></a>
-<a href="https://leetcode.com/MahaAswinSB"><img src="https://img.shields.io/badge/LEETCODE-008080?style=flat-square&logo=leetcode&logoColor=white"/></a>
-<a href="#"><img src="https://img.shields.io/badge/PORTFOLIO-008080?style=flat-square&logo=vercel&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/maha-aswin-s-b-288b43313/"><img src="https://img.shields.io/badge/LINKEDIN-111827?style=for-the-badge&logo=linkedin&logoColor=c9a96a"/></a>
+<a href="mailto:mahaaswinsb@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=gmail&logoColor=c9a96a"/></a>
+<a href="https://github.com/MahaAswin"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=c9a96a"/></a>
+<a href="https://leetcode.com/MahaAswinSB"><img src="https://img.shields.io/badge/LEETCODE-111827?style=for-the-badge&logo=leetcode&logoColor=c9a96a"/></a>
+<a href="https://mahaaswin-portfolio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=c9a96a"/></a>
 </p>
 
 <div align="center">
