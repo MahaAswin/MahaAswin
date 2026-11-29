@@ -1,211 +1,257 @@
-<h1 align="center">Hi 👋, I'm Maha Aswin S B</h1>
+# 👋 Hey, I'm Maha Aswin S B
 
-<h3 align="center">🚀 Full Stack Developer | Java & Spring Boot Developer | MERN Stack Enthusiast</h3>
+<h3 align="center">🚀 Full Stack Developer | Java & Spring Boot | MERN Stack | AI Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Java+Developer;Spring+Boot+Backend+Developer;MERN+Stack+Developer;AI+Application+Builder;Hackathon+Finalist&center=true&width=600&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Scalable+Applications;Backend+Engineering+Enthusiast;Solving+Complex+DSA+Problems;Exploring+AI+%26+Multi-Agent+Systems;Turning+Ideas+Into+Products" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MahaAswin&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/MahaAswin?label=Followers&style=for-the-badge&color=blue" />
+  <img src="https://img.shields.io/github/stars/MahaAswin?label=Total%20Stars&style=for-the-badge&color=yellow" />
 </p>
 
 ---
 
-## 🧠 About Me
+## 🧑‍💻 About Me
 
-* 🎓 **B.Tech Information Technology** @ Sri Eshwar College of Engineering
-* 💻 **Full Stack Developer** specializing in Spring Boot and MERN Stack
-* 🚀 Passionate about building scalable web applications and AI-powered solutions
-* 🏆 National-Level Hackathon Finalist
-* 🔥 **450+ LeetCode** & **900+ Skillrack** Problems Solved
-* 🌱 Continuously learning Backend Systems, System Design, and Modern Web Technologies
+```java
+public class MahaAswin {
+
+    String role = "Full Stack Developer";
+    String primaryLanguage = "Java";
+
+    String[] backend = {
+        "Spring Boot", "Node.js", "Express.js"
+    };
+
+    String[] frontend = {
+        "React.js", "JavaScript", "HTML", "CSS"
+    };
+
+    String[] databases = {
+        "MySQL", "MongoDB", "PostgreSQL"
+    };
+
+    String[] interests = {
+        "Backend Engineering",
+        "System Design",
+        "AI Applications",
+        "Problem Solving"
+    };
+
+    String currentFocus =
+        "Building scalable real-world applications";
+
+    String philosophy =
+        "Learn deeply. Build intelligently. Improve constantly.";
+}
+```
+
+- 🎓 B.Tech Information Technology @ Sri Eshwar College of Engineering
+- 💻 Full Stack Developer with strong backend engineering skills.
+- ☕ Passionate about Java, Spring Boot, REST APIs and database design.
+- 🤖 Interested in AI-powered applications and multi-agent systems.
+- 🧠 Competitive programmer focused on mastering Data Structures & Algorithms.
+- 🚀 Building products that solve real-world problems.
 
 ---
 
-## ⚙️ Tech Stack
-
-### 💻 Languages
+## 🏆 Competitive Programming
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,cpp,python,javascript&theme=dark" />
+  <a href="https://leetcode.com/">
+    <img src="https://img.shields.io/badge/LeetCode-Knight%20Rank-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Problems%20Solved-560%2B-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Contests-72%2B-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Max%20Rating-1930-yellow?style=for-the-badge" />
 </p>
 
-### 🌐 Frontend
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind&theme=dark" />
+  <img src="https://img.shields.io/badge/Skillrack-900%2B%20Problems-purple?style=for-the-badge" />
 </p>
 
-### ⚙️ Backend
+**My approach:** Consistent practice, understanding the underlying concepts, and learning to solve problems efficiently.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,fastapi&theme=dark" />
+---
+
+## ⚡ Tech Arsenal
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,cpp,python,js" />
 </p>
 
-### 🗄️ Database
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql&theme=dark" />
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind" />
 </p>
 
-### 🛠️ Tools
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,fastapi" />
+</p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode&theme=dark" />
+### Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" />
+</p>
+
+### Tools & Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,idea" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🍔 QuickBite – Food Ordering System
+### 01. QueueLess — Smart Queue & Pickup Management Platform
 
-**Tech Stack:** React.js, Spring Boot, PostgreSQL, JWT, Spring Security
+**Building a smarter ordering and pickup experience.**
 
-* Secure JWT Authentication and Role-Based Access Control
-* Food Management and Order Tracking System
-* REST API based Architecture
-* Full Stack Food Ordering Application
+`React` `Spring Boot` `PostgreSQL` `Spring Security` `JWT`
 
----
+- Developing a mobile and web-based ordering and pickup management platform.
+- Shop discovery, online ordering and cart management.
+- Pickup slot scheduling and real-time order tracking.
+- QR-based pickup verification and role-based access control.
+- Notifications and complaint management.
 
-### 🎯 Arivon – AI-Powered Career Intelligence Platform
+### 02. TaskPilot AI — Multi-Agent AI Productivity Platform
 
-**Tech Stack:** React.js, Node.js, Express.js, MongoDB, JWT, Tailwind CSS
+**Automating everyday digital workflows using AI agents.**
 
-* ATS Resume Analysis
-* Skill Gap Detection
-* Job Matching using Adzuna API
-* Industry News Aggregation using NewsAPI
-* Recruiter Dashboard for Talent Discovery
+`React` `Node.js` `Express` `MongoDB` `Gemini`
 
----
+- Built a multi-agent productivity platform.
+- Automates email, career, job application and learning workflows.
+- AI-powered document processing and skill analysis.
+- Integrated Gmail OAuth, Adzuna and LanguageTool.
+- Implemented structured AI responses and provider-level fallback handling.
 
-### 🎒 PackNgo – Tour Package Management System
+### 03. PackNgo — Tour Package Management System
 
-**Tech Stack:** React.js, Spring Boot, PostgreSQL, JWT, Spring Security
+**A multi-vendor travel booking platform.**
 
-* Multi-Vendor Tour Package Booking Platform
-* Role-Based Authentication
-* Vendor Approval Workflow
-* Package Management and Booking Tracking
-* Secure REST APIs
+`React` `Spring Boot` `PostgreSQL` `JWT`
 
----
+- Developed a platform for exploring, comparing and booking tour packages.
+- Implemented vendor registration and approval workflows.
+- Built secure REST APIs and role-based authentication.
+- Developed package management and booking tracking.
 
-### 🤖 JARVIS – AI Voice Assistant
+### 04. QuickBite — Food Ordering System
 
-**Tech Stack:** React, FastAPI, Python, Gemini API, Faster-Whisper, gTTS
+**A full-stack food ordering application.**
 
-* Real-Time Speech-to-Text
-* AI-Powered Conversational Assistant
-* Text-to-Speech Integration
-* Interactive Voice-Based User Experience
+`React` `Spring Boot` `PostgreSQL` `JWT` `Spring Security`
 
----
+- Developed user and admin modules.
+- Implemented food management and order tracking.
+- Built secure authentication and role-based access control.
+- Integrated PostgreSQL with Spring Boot REST APIs.
 
-### 🎵 Musify – Music Playlist Organizer
+### 05. Arivon — AI-Powered Career Intelligence Platform
 
-**Tech Stack:** MongoDB, Express.js, React.js, Node.js, JWT
+**Helping candidates understand and improve their career readiness.**
 
-* MP3 Upload and Playlist Management
-* Artist-Wise Categorization
-* Secure Authentication System
-* Responsive User Interface
+`React` `Node.js` `Express` `MongoDB`
 
----
+- ATS-based resume analysis.
+- Skill gap detection and job matching.
+- Job discovery through Adzuna API.
+- Industry news aggregation.
+- Recruiter dashboard for talent discovery.
 
-## 💼 Internship Experience
+### 06. JARVIS — AI Voice Assistant
 
-### ☕ RAMPeX – Java Full Stack Internship
+`React` `FastAPI` `Python` `Gemini` `Faster-Whisper`
 
-* Developed QuickBite Food Ordering System
-* Worked with React.js, Spring Boot, PostgreSQL and JWT Authentication
-* Implemented Role-Based Access Control and Secure APIs
-
-### 💻 iGenuine Solutions Pvt. Ltd – MERN Stack Internship
-
-* Developed Musify Music Playlist Organizer
-* Implemented Playlist Management Features
-* Worked with MERN Stack and JWT Authentication
+- Real-time speech-to-text.
+- AI-powered conversational assistance.
+- Text-to-speech integration.
+- Interactive voice-based experience.
 
 ---
 
-## 🏆 Achievements
+## 💼 Professional Experience
 
-🥇 Final Round Shortlisted – India Innovates 2026
+### ☕ RAMPeX — Java Full Stack Internship
 
-🥇 Top 10 – Origin National Level Hackathon
+- Worked on QuickBite, a full-stack food ordering system.
+- Developed user and admin modules, food management and dashboards.
+- Worked with Spring Boot, React, PostgreSQL and JWT.
+- Implemented Spring Security and role-based access control.
 
-🥇 Top 15 – CodeSprint 2026 National Level Hackathon
+### 💻 iGenuine Solutions Pvt. Ltd. — MERN Stack Internship
 
-🎯 Organized "Bounty Hunter" Event with 75+ Participants
-
-🤖 Participated in Multiple AI and Web Development Hackathons
+- Developed Musify, a music playlist organizer.
+- Implemented playlist management features.
+- Worked with MongoDB, Express.js, React.js and Node.js.
 
 ---
 
-## 📊 Coding Profiles
+## 🥇 Achievements & Recognition
 
-### LeetCode
+- 🏅 **Knight Rank – LeetCode** | Maximum rating: 1930.
+- 🚀 **India Innovates 2026** – Shortlisted for the final round.
+- 🏆 **Origin National Level Hackathon** – Top 10.
+- 🏆 **CodeSprint 2026** – Top 15.
+- 🎯 Organized Bounty Hunter, a college technical event with 75+ participants.
 
-🔥 Problems Solved: **300+**
+---
 
-⭐ Maximum Rating: **1583**
+## 📊 GitHub Performance
 
-### Skillrack
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=MahaAswin&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=MahaAswin&theme=tokyonight&hide_border=true" />
+</p>
 
-⚡ Problems Solved: **900+**
+<p align="center">
+  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MahaAswin&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-🏅 Certificates Earned: **6**
+<p align="center">
+  <img width="85%" src="https://github-profile-trophy.vercel.app/?username=MahaAswin&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
 
 ---
 
 ## 📜 Certifications
 
-* NPTEL Certified in Design Thinking – A Primer (IIT Madras)
-* Java Programming – Infosys
-* Introduction to Generative AI – IBM SkillBuild
-* Mastering Data Structures & Algorithms using C and C++
-* Python Programming Masterclass
-* Essential Canva for Graphic Design
-* C++ Spoken Tutorial Certification – IIT Bombay
-* C Spoken Tutorial Certification – IIT Bombay
+- Design Thinking – A Primer | NPTEL (IIT Madras)
+- Java Programming | Infosys
+- Introduction to Generative AI | IBM SkillsBuild
+- Mastering Data Structures & Algorithms | Udemy
+- Introduction to Cloud Infrastructure | Microsoft Learn
 
 ---
 
-## 📈 GitHub Analytics
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MahaAswin&show_icons=true&theme=tokyonight" />
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=MahaAswin&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MahaAswin&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 🌐 Connect With Me
+## 🤝 Let's Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/maha-aswin-s-b-288b43313/">
-    <img src="https://img.shields.io/badge/LinkedIn-Maha%20Aswin%20S%20B-blue?style=for-the-badge&logo=linkedin">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
-
-  <a href="mailto:mahaaswin.sb2024it@sece.ac.in">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail">
+  <a href="mailto:mahaaswinsb@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-
   <a href="https://github.com/MahaAswin">
-    <img src="https://img.shields.io/badge/GitHub-MahaAswin-black?style=for-the-badge&logo=github">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
   </a>
 </p>
 
 ---
 
-## 💡 Motto
-
-> "Code. Build. Learn. Improve. Repeat. 🚀"
+<p align="center">
+  <h3 align="center">💡 My Developer Philosophy</h3>
+  <h3 align="center">"Don't just write code. Engineer solutions that matter."</h3>
+</p>
 
 <p align="center">
-  ⭐ If you like my work, consider following me and checking out my repositories!
+  ⭐ If you find my work interesting, explore my repositories and let's build something amazing!
 </p>
