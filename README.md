@@ -17,8 +17,8 @@
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/overview.svg" width="100%" alt="Skill radar and core languages" />
-<br/>
-<a href="https://leetcode.com/MahaAswinSB"><img width="620" src="https://leetcard.jacoblin.cool/MahaAswinSB?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" /></a>
+<br/><br/>
+<a href="https://leetcode.com/MahaAswinSB"><img width="470" src="https://leetcard.jacoblin.cool/MahaAswinSB?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" /></a>
 </div>
 
 <div align="center"><img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/h_projects.svg" width="100%" alt="Selected projects" /></div>
