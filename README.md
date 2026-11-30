@@ -11,23 +11,14 @@
 
 <div align="center"><img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/h_about.svg" width="100%" alt="About" /></div>
 
-<p align="center">
-I'm <b>Maha Aswin S B</b>, a B.Tech Information Technology student at Sri Eshwar College of Engineering (2024–2028).<br/>
-I design and build scalable backends, clean frontends and AI-powered products, with a strong foundation in data structures and algorithms.
-</p>
-
-- **Recently completed:** QueueLess, a smart queue and pickup management platform
-- **Recently shipped:** TaskPilot AI, a multi-agent productivity platform
-- **Looking for:** backend and full stack roles where I can ship real products at scale
-- **Hackathons:** India Innovates 2026 finalist · Origin Top 10 · CodeSprint 2026 Top 15
-- **Ask me about:** Spring Boot, JWT and RBAC, multi-agent AI, problem solving
+<div align="center"><img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/about.svg" width="100%" alt="About Maha Aswin S B" /></div>
 
 <div align="center"><img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/h_focus.svg" width="100%" alt="Skills and focus" /></div>
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/overview.svg" width="100%" alt="Skill radar and core languages" />
 <br/>
-<a href="https://leetcode.com/MahaAswinSB"><img height="170" src="https://leetcard.jacoblin.cool/MahaAswinSB?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" /></a>
+<a href="https://leetcode.com/MahaAswinSB"><img width="620" src="https://leetcard.jacoblin.cool/MahaAswinSB?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" /></a>
 </div>
 
 <div align="center"><img src="https://raw.githubusercontent.com/MahaAswin/MahaAswin/main/h_projects.svg" width="100%" alt="Selected projects" /></div>
