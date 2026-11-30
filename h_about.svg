@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="44" viewBox="0 0 860 44"><defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07090f"/><stop offset="1" stop-color="#121a2b"/></linearGradient>
-<linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#c9a96a" stop-opacity=".9"/><stop offset="1" stop-color="#e8d3a2" stop-opacity=".5"/></linearGradient>
-<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#c9a96a" stop-opacity=".18"/><stop offset="1" stop-color="#c9a96a" stop-opacity="0"/></radialGradient>
-<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
-</defs>
-<style>.sheen{animation:s 6s ease-in-out infinite}@keyframes s{0%,100%{opacity:.5}50%{opacity:1}}.grow{transform-origin:left;animation:gr 1.4s ease-out}@keyframes gr{from{transform:scaleX(0)}}</style><line x1="20" y1="22" x2="383.0" y2="22" stroke="#c9a96a" stroke-opacity=".35"/><line x1="477.0" y1="22" x2="840" y2="22" stroke="#c9a96a" stroke-opacity=".35"/><rect x="380.0" y="19" width="6" height="6" transform="rotate(45 383.0 22)" fill="#c9a96a"/><rect x="474.0" y="19" width="6" height="6" transform="rotate(45 477.0 22)" fill="#c9a96a"/><text x="430" y="27" font-size="12" letter-spacing="5" fill="#e8d3a2" text-anchor="middle" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif">ABOUT</text></svg>
